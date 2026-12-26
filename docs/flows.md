@@ -23,6 +23,7 @@ This document describes the current, implemented USD-credit demo. Amounts in API
 | Player | Open support conversation | `POST /api/support` | Conversation, first message, audit |
 | Player/operator | Reply to support | `POST /api/support/:id/messages` or `/api/admin/support/:id/messages` | Message and conversation updated time |
 | Operator | Close or reopen support | `POST /api/admin/support/:id/close` or `/reopen` | Conversation status and audit |
+| Operator | Inspect player directory and protection state | `GET /api/admin/players` | Reads player wallets and limits |
 | Operator | Inspect audit and accounting | `GET /api/admin/audit`, `GET /api/admin/journal` | Reads actor actions and posting totals |
 
 Other read routes provide the lists used by the UI: `/api/me`, `/api/overview`, `/api/markets`, `/api/bets`, `/api/deposits`, `/api/withdrawals`, `/api/casino/rounds`, `/api/responsible`, `/api/support`, `/api/support/:id/messages`, and the corresponding operator list/message routes. `/api/health` is public.

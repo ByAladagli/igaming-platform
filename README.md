@@ -4,7 +4,7 @@ An original, self-contained USD-credit betting demo. It does **not** copy source
 
 ![Player sportsbook on desktop](docs/images/player-desktop.png)
 
-[Mobile player view](docs/images/player-mobile.png) · [Operator support view](docs/images/admin-support.png)
+[Mobile player view](docs/images/player-mobile.png) · [Operator support view](docs/images/admin-support.png) · [Operator player directory](docs/images/admin-players.png)
 
 ## Run locally
 
@@ -19,13 +19,13 @@ $env:DB_PATH = './demo.sqlite'
 npm start
 ```
 
-Open `http://127.0.0.1:4300`. Create a player account in the UI. Sign out and use the operator credentials to approve the player's demo deposit. Run `npm test` for the API and accounting checks. `.env` and SQLite files are excluded from Git.
+Open `http://127.0.0.1:4300`. Create a player account in the UI. Sign out and use the operator credentials to approve the player's demo deposit. Run `npm test` for the API and accounting checks. `.env` and SQLite files are excluded from Git. For a consistent copy of a running SQLite database, set `DB_PATH` and run `npm run backup`. The script creates a timestamped backup in `backups/` and verifies it with SQLite `quick_check`. Keep backups outside the repository and test restoration with a separate database file.
 
 ## Actual flows
 
 | Player | Operator | Ledger effect |
 | --- | --- | --- |
-| Register and sign in | Bootstrap operator via environment | Player wallet starts at zero |
+| Register and sign in | Bootstrap operator via environment; inspect player list | Player wallet starts at zero |
 | Request demo USD credit | Approve or reject | Approval posts treasury debit and player wallet credit |
 | Request demo withdrawal | Mark demo payout complete or reject | Request reserves funds; completion moves reserve to paid; rejection refunds wallet |
 | View open market and place bet | Create, suspend, reopen, settle win/loss | Stake moves player to stakes; winning payout moves stakes to player |
