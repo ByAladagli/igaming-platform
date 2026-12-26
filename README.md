@@ -1,5 +1,7 @@
 # iGaming Demo — Casino & Sportsbook Platform
 
+[![Test](https://github.com/ByAladagli/igaming-platform/actions/workflows/test.yml/badge.svg)](https://github.com/ByAladagli/igaming-platform/actions/workflows/test.yml)
+
 **Player and operator workflows in one working, original USD-credit demo.** Register a player, request demo credits, review the request as an operator, place a sportsbook bet or roulette round, and follow the journal and live-support conversation.
 
 Built by **[Mehmet Hilmi Özkan](https://mehmethilmiozkan.com/tr)**. Explore the related services: [sportsbook and betting software](https://mehmethilmiozkan.com/tr/hizmetler/bahis-platformu-yazilimi) · [casino platform software](https://mehmethilmiozkan.com/tr/hizmetler/casino-platformu-yazilimi) · [request an iGaming project quote](https://mehmethilmiozkan.com/tr/proje-teklifi/igaming).
