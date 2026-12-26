@@ -70,7 +70,7 @@ Other read routes provide the lists used by the UI: `/api/me`, `/api/overview`, 
 ### Responsible gaming
 
 - The default daily combined stake cap is $1,000. The player may lower it immediately; an increase within 24 hours of a change is rejected.
-- A player may self exclude for 1–365 days. The sportsbook and roulette reject stakes until the stored UTC end time.
+- A player may self exclude for 1–365 days. The sportsbook, roulette, and new demo deposit requests are blocked until the stored UTC end time. A later request can extend this period but cannot shorten it. Withdrawals and support remain available.
 - The cap is checked against today's UTC sportsbook stakes and roulette stakes inside the same write transaction as the new stake.
 
 ## Accounting and access invariants
