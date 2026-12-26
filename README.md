@@ -1,6 +1,10 @@
-# iGaming Demo
+# iGaming Demo — Casino & Sportsbook Platform
 
-An original, self-contained USD-credit betting demo. It does **not** copy source code from TsadaLabs Casino, Casino Game Aggregator, or Openora. Those repositories informed the boundaries between player, operator, wallet, game, and provider systems.
+**Player and operator workflows in one working, original USD-credit demo.** Register a player, request demo credits, review the request as an operator, place a sportsbook bet or roulette round, and follow the journal and live-support conversation.
+
+Built by **[Mehmet Hilmi Özkan](https://mehmethilmiozkan.com/tr)**. Explore the related services: [sportsbook and betting software](https://mehmethilmiozkan.com/tr/hizmetler/bahis-platformu-yazilimi) · [casino platform software](https://mehmethilmiozkan.com/tr/hizmetler/casino-platformu-yazilimi) · [request an iGaming project quote](https://mehmethilmiozkan.com/tr/proje-teklifi/igaming).
+
+**Bahis sitesi veya casino yazılımı arıyorsanız:** Bu repo, oyuncu hesabından yönetici onayına kadar çalışan bir teknik demodur. Gerçek para, IBAN, canlı oran veya oyun sağlayıcısı bağlantısı içermez. İhtiyacınıza göre geliştirilecek platform için yukarıdaki hizmet sayfalarını inceleyebilirsiniz.
 
 ![Player sportsbook on desktop](docs/images/player-desktop.png)
 
@@ -48,5 +52,11 @@ For every implemented route, state transition, error, and accounting rule, see [
 ## Product boundaries
 
 This is a **local demonstration**, not a real-money gambling operation. The operator supplies market odds and settlement outcomes. Roulette uses Node's cryptographic random integer generator; it is not certified. Demo credit approval is an internal ledger event and demo payout completion is an internal status change. Production use would require jurisdiction-specific licensing, certified games, identity and age checks, provider contracts, payment reconciliation, data protection, monitoring, backups, and independent security review.
+
+## Özel iGaming projesi
+
+Mehmet Hilmi Özkan ile [bahis ve bet platformu yazılımı](https://mehmethilmiozkan.com/tr/hizmetler/bahis-platformu-yazilimi), [casino sitesi yazılımı](https://mehmethilmiozkan.com/tr/hizmetler/casino-platformu-yazilimi) veya [iGaming projeniz için teklif](https://mehmethilmiozkan.com/tr/proje-teklifi/igaming) hakkında iletişime geçebilirsiniz. Bu depo demo kapsamını gösterir; canlı operatör kurulumu ve harici sağlayıcı bağlantıları ayrı bir proje gerektirir.
+
+## References and provenance
 
 Architecture references: [TsadaLabs Casino](https://github.com/TsadaLabs/casino) (player/operator and finance workflows), [Casino Game Aggregator](https://github.com/nekzabirov/Casino-Game-Aggregator) (provider isolation and callback design), [Openora](https://github.com/blurifycom/openora) (module boundaries). No reference source or artwork is included in this repository.
