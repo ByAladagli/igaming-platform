@@ -33,7 +33,9 @@ Open `http://127.0.0.1:4300`. Create a player account in the UI. Sign out and us
 | Open support conversation and send messages | Reply, close, reopen | Messages persist; active views poll every five seconds |
 | Set daily stake limit or self exclusion | View audit trail | Stakes across sportsbook and roulette respect the limit |
 
-Money is represented as integer USD cents. Every transfer has a unique journal key, two postings, and a zero-sum invariant. Financial state changes run inside `BEGIN IMMEDIATE` database transactions. Wallet debits check available funds. Market settlement and payment review cannot be applied twice. Roulette requests use a player-supplied request ID so a repeat returns the same result.
+Money is represented as integer USD cents. Every transfer has a unique journal key, two postings, and a zero-sum invariant. Financial state changes run inside `BEGIN IMMEDIATE` database transactions. Deposit, withdrawal and sportsbook creations use client request IDs so a retried submission cannot apply twice. Wallet debits check available funds. Market settlement and payment review cannot be applied twice. Roulette requests use a player-supplied request ID so a repeat returns the same result.
+
+For every implemented route, state transition, error, and accounting rule, see [the flow inventory](docs/flows.md).
 
 ## Data and trust boundaries
 
